@@ -1,3 +1,4 @@
+# 本文件含固定绑定（D1/KV）与 v3.6.0 的 Durable Object，同步上游后请保留
 name = "cloud-mail"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
