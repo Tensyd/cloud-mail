@@ -58,3 +58,4 @@ new_sqlite_classes = ["MailHub"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+# 2026-12-14：基线升级至 v3.6.1；数据库改为首个请求自动初始化，不再需要手动访问 /api/init
